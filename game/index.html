@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DEAD ENGINE POST — your engine is dead, the thermals are your only throttle</title>
+<meta name="description" content="A mail-plane flight game with a dead engine: ride 96 thermal columns between 24 island airstrips. 48 mail routes, 12 weather fronts, 36 cargoes, 60 stamps.">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #10182b; }
+  body { display: grid; place-items: center; }
+  #game {
+    display: block;
+    width: min(100vw, 177.78vh);
+    height: min(56.25vw, 100vh);
+    touch-action: none;
+    cursor: crosshair;
+  }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" aria-label="Dead Engine Post: a mail plane with a dead engine glides between island airstrips, climbing only inside thermal columns marked by circling birds. Arrow keys or A and D bank, W and S pitch, Shift dives, Space flares, C changes camera, M opens the route map, P pauses."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
